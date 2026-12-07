@@ -1,1 +1,1 @@
-salom duunyo
+print("salom duunyo")
