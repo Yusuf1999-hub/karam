@@ -1,0 +1,2 @@
+parol = input(">>> ")
+    harf
