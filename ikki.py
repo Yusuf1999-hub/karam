@@ -35,3 +35,5 @@ for i in range(10):
 
 for i in "salom":
     print(i.upper())
+for x in "Vali":
+    print(x.lower())
